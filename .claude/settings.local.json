@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(Remove-Item *)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\royal\\\\OneDrive\\\\Desktop\\\\Portfolio\\\\rajesh-portfolio\\\\src\\\\components\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\royal\\\\OneDrive\\\\Desktop\\\\Portfolio\\\\rajesh-portfolio\\\\src\\\\data\")",
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 4)",
+      "Bash(Get-Content \"C:\\\\Users\\\\royal\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-royal-OneDrive-Desktop-Portfolio\\\\c1116550-1074-4713-8db0-68e2fb775b56\\\\tasks\\\\bnjvd4jc3.output\" -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
