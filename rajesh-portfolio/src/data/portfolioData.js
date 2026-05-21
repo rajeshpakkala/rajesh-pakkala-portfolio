@@ -10,7 +10,7 @@ export const personal = {
 
 export const skills = [
   {
-    category: "AI & Generative AI",
+    category: "Agentic AI & Gen AI",
     featured: true,
     desc: "Modern AI stack for building intelligent, agentic, and LLM-powered Java applications",
     items: [

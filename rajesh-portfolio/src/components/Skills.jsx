@@ -1,6 +1,7 @@
 import { skills } from '../data/portfolioData';
+import AIVisual from './AIVisual';
 
-const aiGroup   = skills.find(g => g.featured);
+const aiGroup    = skills.find(g => g.featured);
 const coreSkills = skills.filter(g => !g.featured);
 
 export default function Skills() {
@@ -16,28 +17,38 @@ export default function Skills() {
         {/* ── AI Spotlight ── */}
         {aiGroup && (
           <div className="ai-spotlight">
-            {/* animated glow ring */}
             <div className="ai-spotlight-ring" />
 
-            <div className="ai-spotlight-header">
-              <div className="ai-spotlight-left">
-                <span className="ai-spotlight-icon-big">🧠</span>
-                <div>
-                  <div className="ai-spotlight-title">{aiGroup.category}</div>
-                  <div className="ai-spotlight-desc">{aiGroup.desc}</div>
+            {/* two-column: content left, robot right */}
+            <div className="ai-spotlight-body">
+
+              {/* LEFT — text + skill cards */}
+              <div className="ai-spotlight-content">
+                <div className="ai-spotlight-header">
+                  <div className="ai-spotlight-left">
+                    <span className="ai-spotlight-icon-big">🧠</span>
+                    <div>
+                      <div className="ai-spotlight-title">{aiGroup.category}</div>
+                      <div className="ai-spotlight-desc">{aiGroup.desc}</div>
+                    </div>
+                  </div>
+                  <span className="ai-emerging-badge">⚡ Emerging Tech</span>
+                </div>
+
+                <div className="ai-cards-grid">
+                  {aiGroup.items.map((item) => (
+                    <div key={item.name} className="ai-skill-card">
+                      <span className="ai-skill-icon">{item.icon}</span>
+                      <span className="ai-skill-name">{item.name}</span>
+                      <span className="ai-skill-note">{item.note}</span>
+                    </div>
+                  ))}
                 </div>
               </div>
-              <span className="ai-emerging-badge">⚡ Emerging Tech</span>
-            </div>
 
-            <div className="ai-cards-grid">
-              {aiGroup.items.map((item) => (
-                <div key={item.name} className="ai-skill-card">
-                  <span className="ai-skill-icon">{item.icon}</span>
-                  <span className="ai-skill-name">{item.name}</span>
-                  <span className="ai-skill-note">{item.note}</span>
-                </div>
-              ))}
+              {/* RIGHT — animated robot visual */}
+              <AIVisual />
+
             </div>
           </div>
         )}
