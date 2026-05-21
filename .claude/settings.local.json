@@ -8,7 +8,13 @@
       "Bash(mkdir -p \"C:\\\\Users\\\\royal\\\\OneDrive\\\\Desktop\\\\Portfolio\\\\rajesh-portfolio\\\\src\\\\data\")",
       "Bash(npm run *)",
       "Bash(Start-Sleep -Seconds 4)",
-      "Bash(Get-Content \"C:\\\\Users\\\\royal\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-royal-OneDrive-Desktop-Portfolio\\\\c1116550-1074-4713-8db0-68e2fb775b56\\\\tasks\\\\bnjvd4jc3.output\" -ErrorAction SilentlyContinue)"
+      "Bash(Get-Content \"C:\\\\Users\\\\royal\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-royal-OneDrive-Desktop-Portfolio\\\\c1116550-1074-4713-8db0-68e2fb775b56\\\\tasks\\\\bnjvd4jc3.output\" -ErrorAction SilentlyContinue)",
+      "Bash(npm list *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(gh --version)",
+      "Bash(where git *)"
     ]
   }
 }

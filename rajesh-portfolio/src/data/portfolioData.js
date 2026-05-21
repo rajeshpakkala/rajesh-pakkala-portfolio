@@ -12,16 +12,16 @@ export const skills = [
   {
     category: "AI & Generative AI",
     featured: true,
-    desc: "Modern AI stack for building intelligent, agentic, and LLM-powered applications",
+    desc: "Modern AI stack for building intelligent, agentic, and LLM-powered Java applications",
     items: [
-      "Spring AI",
-      "LangChain4j",
-      "RAG (Retrieval-Augmented Generation)",
-      "Vector Databases",
-      "Tool Calling",
-      "Prompt Engineering",
-      "Google ADK",
-      "Multi-Agentic AI",
+      { name: "Spring AI",            icon: "🌱", note: "Java-native AI framework for LLM integration" },
+      { name: "LangChain4j",          icon: "🔗", note: "LLM orchestration & chain building for Java" },
+      { name: "RAG",                  icon: "🔍", note: "Retrieval-Augmented Generation pipelines" },
+      { name: "Vector Databases",     icon: "🗄️", note: "Semantic search & embedding storage" },
+      { name: "Tool Calling",         icon: "🛠️", note: "Agent function invocation & execution" },
+      { name: "Prompt Engineering",   icon: "✍️", note: "Precision LLM prompt design & optimization" },
+      { name: "Google ADK",           icon: "🤖", note: "Agent Development Kit for multi-agent apps" },
+      { name: "Multi-Agentic AI",     icon: "🧠", note: "Autonomous multi-agent orchestration systems" },
     ],
   },
   {
@@ -112,6 +112,26 @@ export const projects = [
       "Reactive non-blocking communication with WebFlux",
     ],
     tech: ["Java", "Spring Boot", "Spring WebFlux", "WebClient", "JWT", "MySQL"],
+  },
+  {
+    icon: "🛒",
+    title: "E-Commerce Microservices Backend",
+    company: "Personal Project · Open Source",
+    github: "https://github.com/rajeshpakkala/microservices-ecommerce-backend",
+    desc: "A fully distributed e-commerce backend built with a microservices architecture — independently deployable services communicating via REST and Kafka, secured with JWT and RBAC, with a centralised API Gateway and Eureka-based service discovery.",
+    highlights: [
+      "API Gateway for unified routing & Eureka Server for service discovery",
+      "Auth Service with JWT authentication & role-based access control",
+      "Product, Cart, Order & Payment services with Feign Client inter-service calls",
+      "Kafka-driven async communication for order and payment events",
+      "Mail Service integration for order confirmations & notifications",
+      "Review System for product ratings and customer feedback",
+    ],
+    tech: [
+      "Java", "Spring Boot", "Microservices", "Apache Kafka",
+      "Eureka Server", "API Gateway", "Feign Client",
+      "JWT", "RBAC", "Mail Service", "Notification System", "MySQL",
+    ],
   },
 ];
 

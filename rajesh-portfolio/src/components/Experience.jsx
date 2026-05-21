@@ -1,4 +1,4 @@
-import { experience, education } from '../data/portfolioData';
+import { experience } from '../data/portfolioData';
 
 export default function Experience() {
   return (
@@ -24,21 +24,6 @@ export default function Experience() {
               </div>
             </div>
           ))}
-
-          {/* Education entry */}
-          <div className="timeline-item">
-            <div className="timeline-dot" style={{ borderColor: 'var(--purple)', boxShadow: '0 0 10px rgba(167,139,250,0.45)' }} />
-            <div className="exp-card">
-              <div className="exp-header">
-                <span className="exp-company">{education.university}</span>
-                <span className="exp-period" style={{ background: 'var(--purple-dim)', color: 'var(--purple)', borderColor: 'rgba(167,139,250,0.2)' }}>
-                  {education.period}
-                </span>
-              </div>
-              <div className="exp-role" style={{ color: 'var(--cyan)' }}>{education.degree}</div>
-              <div className="exp-location">🎓 {education.cgpa}</div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
